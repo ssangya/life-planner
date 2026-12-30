@@ -4,7 +4,7 @@ A personal planner for any year, in one HTML file. There is nothing to install a
 
 ![The planner on three phones, showing Today, Health and the quick panel](docs/phones.jpg)
 
-*Shown here in a purple tint with sample entries. The planner comes in the pastel colours below.*
+*The purple theme, with sample entries. The pastel theme below is the default; switch in Settings.*
 
 ![The Health page on a computer](docs/health.jpg)
 
@@ -42,6 +42,10 @@ Then open <http://localhost:8000>. You can also double-click `index.html`, but b
 
 The planner follows the current year. To use another one, open **Settings** and change **Planner year**. Plans, moods, money and other dated entries stay with their own year, and so does your word for the year. Habits, goals, books and the vision board carry over.
 
+## Choose the colours
+
+Open **Settings** and pick **Pastel** or **Purple** under Colour theme. You can also set your own two accent colours there.
+
 ## Where your entries are kept
 
 - **On your own site or computer:** in that browser only. They do not sync between devices, and clearing the browser's site data erases them. Use **Settings, Backup** to download a copy or move to another browser.
@@ -53,7 +57,7 @@ No entries are ever written to this repository. The page loads its fonts from Go
 
 Everything is in `index.html`: styles, then the page, then the script. Good places to start:
 
-- `--c1` and `--c2`, near the top: the two accent colours, also in Settings
+- `:root` and `:root[data-look=purple]`, near the top: the colours of each theme
 - `TYPES` and `MINS`: workouts and their lengths
 - `CATS`: spending categories
 - `STEPS`: the monthly reset checklist
