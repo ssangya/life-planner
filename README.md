@@ -2,7 +2,11 @@
 
 A personal planner for any year, in one HTML file. There is nothing to install and no build step.
 
-![The Health page](docs/health.jpg)
+![The planner on three phones, showing Today, Health and the quick panel](docs/phones.jpg)
+
+*Shown here in a purple tint with sample entries. The planner comes in the pastel colours below.*
+
+![The Health page on a computer](docs/health.jpg)
 
 ## What it does
 
